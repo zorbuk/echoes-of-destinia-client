@@ -1,0 +1,5 @@
+# Los instaladores van en Releases (GitHub no admite archivos de más de 100 MB)
+*
+!.gitignore
+!README.md
+!LICENSE
