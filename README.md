@@ -10,7 +10,7 @@
 <!-- eod-downloads:start -->
 | Sistema / System | Descarga directa / Direct download |
 | :--- | :--- |
-| **Windows 64-bit** | [**Descargar para Windows · Download for Windows (.exe)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/download/v0.1.10/EchoesOfDestinia-Setup-0.1.10.exe) |
+| **Windows 64-bit** | [**Descargar para Windows · Download for Windows (.exe)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/download/v0.1.11/EchoesOfDestinia-Setup-0.1.11.exe) |
 | **Linux x64** | [**Descargar para Linux · Download for Linux (.tar.gz)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/latest/download/EchoesOfDestinia-linux-x64.tar.gz) |
 <!-- eod-downloads:end -->
 
