@@ -5,11 +5,12 @@
   <a href="#español">Español</a> · <a href="#english">English</a>
 </p>
 
-## Descargar el juego · Download the game
+## Jugar o descargar · Play or download
 
 <!-- eod-downloads:start -->
-| Sistema / System | Descarga directa / Direct download |
+| Plataforma / Platform | Jugar o descargar / Play or download |
 | :--- | :--- |
+| **Web · itch.io** | [**Jugar en el navegador · Play in your browser**](https://zorbuk.itch.io/echoes-of-destinia) |
 | **Windows 64-bit** | [**Descargar para Windows · Download for Windows (.exe)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/download/v0.1.11/EchoesOfDestinia-Setup-0.1.11.exe) |
 | **Linux x64** | [**Descargar para Linux · Download for Linux (.tar.gz)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/latest/download/EchoesOfDestinia-linux-x64.tar.gz) |
 <!-- eod-downloads:end -->
@@ -18,12 +19,12 @@
 
 ## Español
 
-**Solo necesitas un archivo.** Elige tu sistema en la tabla de arriba.
+[**Juega en el navegador**](https://zorbuk.itch.io/echoes-of-destinia) sin instalar nada. Si prefieres el cliente de escritorio, elige tu sistema en la tabla de arriba.
 
 - **Windows** — Abre el instalador `.exe`, sigue los pasos y abre **Echoes of Destinia** desde el escritorio.
 - **Linux** — Extrae el archivo `.tar.gz`, abre la carpeta **EchoesOfDestinia** y ejecuta `eod-desktop`.
 
-El juego busca actualizaciones al abrirse. La conexión a **Destinia - PTR** ya está configurada. Puedes iniciar sesión, crear una cuenta o jugar como invitado.
+El cliente de escritorio busca actualizaciones al abrirse. La conexión a **Destinia - PTR** ya está configurada. Puedes iniciar sesión, crear una cuenta o jugar como invitado.
 
 > [!IMPORTANT]
 > **Destinia - PTR es el reino de desarrollo.** Todo el juego puede cambiar. Habrá wipe en la versión 1.0.
@@ -32,12 +33,12 @@ Si Windows muestra «Editor desconocido», comprueba que has descargado el insta
 
 ## English
 
-**You only need one file.** Choose your system in the table above.
+[**Play in your browser**](https://zorbuk.itch.io/echoes-of-destinia) without installing anything. For the desktop client, choose your platform in the table above.
 
 - **Windows** — Run the `.exe` installer, follow the steps and open **Echoes of Destinia** from your desktop.
 - **Linux** — Extract the `.tar.gz` archive, open the **EchoesOfDestinia** folder and run `eod-desktop`.
 
-The game checks for updates on launch. **Destinia - PTR** is already configured. You can sign in, create an account or play as a guest.
+The desktop client checks for updates on launch. **Destinia - PTR** is already configured. You can sign in, create an account or play as a guest.
 
 > [!IMPORTANT]
 > **Destinia - PTR is the development realm.** Everything in the game may change. There will be a wipe at version 1.0.
