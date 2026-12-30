@@ -11,7 +11,7 @@
 | Plataforma / Platform | Jugar o descargar / Play or download |
 | :--- | :--- |
 | **Web · itch.io** | [**Jugar en el navegador · Play in your browser**](https://zorbuk.itch.io/echoes-of-destinia) |
-| **Windows 64-bit** | [**Descargar para Windows · Download for Windows (.exe)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/download/v0.1.13/EchoesOfDestinia-Setup-0.1.13.exe) |
+| **Windows 64-bit** | [**Descargar para Windows · Download for Windows (.exe)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/download/v0.1.14/EchoesOfDestinia-Setup-0.1.14.exe) |
 | **Linux x64** | [**Descargar para Linux · Download for Linux (.tar.gz)**](https://github.com/zorbuk/echoes-of-destinia-client/releases/latest/download/EchoesOfDestinia-linux-x64.tar.gz) |
 <!-- eod-downloads:end -->
 
